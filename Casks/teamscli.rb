@@ -4,11 +4,11 @@ cask "teamscli" do
 
   on_macos do
     on_arm do
-      sha256 "31498ee55b8604a89b2ab49e4b5c14c3f1730a9ed7fe27a4de256f449947484f"
+      sha256 "df7e1e5903bd7a4e040a6f8d496f55fcc287bdfe352cda82acaf220baeae3fd5"
       url "https://github.com/cgrossde/teamscli/releases/download/v#{version}/teamscli_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d92acafa14e7ee4e0b3a97c021764f026ccbd7992a8ab1bda87df050a2190321"
+      sha256 "c17bb919ba0fa494ba8e3434c79d29e6f157c6ae567fefc63326abacdf2b20e2"
       url "https://github.com/cgrossde/teamscli/releases/download/v#{version}/teamscli_darwin_amd64.tar.gz"
     end
   end
